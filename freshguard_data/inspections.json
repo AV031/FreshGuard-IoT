@@ -1,0 +1,26 @@
+[
+  {
+    "inspection_id": "ddcaf93a",
+    "batch_id": "FG-4791BE2C",
+    "timestamp": "2026-12-07T15:40:45",
+    "observed_condition": "Looks normal",
+    "notes": "",
+    "image_path": "freshguard_data\\inspection_images\\FG-4791BE2C_20261207_154045_da2e.jpg"
+  },
+  {
+    "inspection_id": "b738bd7b",
+    "batch_id": "FG-4791BE2C",
+    "timestamp": "2026-12-07T15:42:23",
+    "observed_condition": "Minor visible damage",
+    "notes": "",
+    "image_path": "freshguard_data\\inspection_images\\FG-4791BE2C_20261207_154223_1533.jpg"
+  },
+  {
+    "inspection_id": "960df83b",
+    "batch_id": "FG-39DFECD3",
+    "timestamp": "2026-12-07T16:19:13",
+    "observed_condition": "Soft / wrinkled",
+    "notes": "",
+    "image_path": "freshguard_data\\inspection_images\\FG-39DFECD3_20261207_161913_1949.jpg"
+  }
+]

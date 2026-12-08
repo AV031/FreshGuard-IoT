@@ -1,0 +1,9 @@
+timestamp,batch_id,temperature,humidity,source,valid
+2026-12-07T16:06:17,FG-4791BE2C,20.0,70.0,Manual,True
+2026-12-07T08:06:38,FG-4791BE2C,27.0,90.0,C. Prolonged excursion,True
+2026-12-07T12:06:38,FG-4791BE2C,28.0,90.0,C. Prolonged excursion,True
+2026-12-07T16:06:38,FG-4791BE2C,29.0,90.0,C. Prolonged excursion,True
+2026-12-07T16:19:35,FG-39DFECD3,21.5,71.0,Manual,True
+2026-12-07T08:20:37,FG-A95848B9,20.0,90.0,C. Prolonged excursion,True
+2026-12-07T12:20:37,FG-A95848B9,21.0,90.0,C. Prolonged excursion,True
+2026-12-07T16:20:37,FG-A95848B9,22.0,90.0,C. Prolonged excursion,True

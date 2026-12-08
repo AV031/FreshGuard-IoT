@@ -1,0 +1,26 @@
+[
+  {
+    "batch_id": "FG-4791BE2C",
+    "produce": "Tomato",
+    "quantity": 10.0,
+    "unit": "kg",
+    "entry_time": "2026-12-07T15:38:59",
+    "notes": ""
+  },
+  {
+    "batch_id": "FG-A95848B9",
+    "produce": "Potato",
+    "quantity": 10.0,
+    "unit": "kg",
+    "entry_time": "2026-12-07T16:17:43",
+    "notes": ""
+  },
+  {
+    "batch_id": "FG-39DFECD3",
+    "produce": "Banana",
+    "quantity": 10.0,
+    "unit": "kg",
+    "entry_time": "2026-12-07T16:18:24",
+    "notes": ""
+  }
+]
